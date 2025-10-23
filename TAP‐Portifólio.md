@@ -16,13 +16,13 @@ Deverá ser desenvolvido com HTML e CSS
 
 ## Milestones
 
-|            Marcos            | Previsão |
-| ---------------------------- | -------- |
-| Aprovação Inicial do Projeto |  Dia 1   |
-| Conclusão do Design          |  Dia 2   |
-| Início do Desenvolvimento    |  Dia 2   |
-| Revisão e Correções          |  Dia 2   |
-| Entrega Final                |  Dia 2   |
+|            MARCOS            | PREVISÃO |  DATA |   
+| ---------------------------- | -------  | ----- |
+| Aprovação Inicial do Projeto |  Dia 1   | 16/10 |
+| Conclusão do Design          |  Dia 2   | 23/10 |
+| Início do Desenvolvimento    |  Dia 2   | 23/10 |
+| Revisão e Correções          |  Dia 2   | 23/10 |
+| Entrega Final                |  Dia 3   | 30/10 |
 
                 
 ## Equipe do Projeto
@@ -42,4 +42,4 @@ Yuri - Patrocinador(a)
 
     valor/hr = R$ 15,00 
 
-    custo = R$ 120,00 (4 horas/dia)
+    custo = R$ 180,00 (4 horas/dia)
