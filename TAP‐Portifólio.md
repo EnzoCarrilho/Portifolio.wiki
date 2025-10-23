@@ -7,7 +7,7 @@ Versão: 1.0.0 | Autor: Enzo Carrilho
 Desenvolver um Protifólio pessoal para divulgação de um perfil Profissional.
 
 ## Justificativa
-Informar pessoas que procuram por profissionais com conhecimento e formações na área de desenvolvimento.
+Divulgação do Protifólio para que alcance pessoas que procuram por profissionais com conhecimento e formações na área de desenvolvimento.
 
 ## Descrição e Principais REQs
 WebSite estático que transmita profissionalismo, deverá conter informações sobre Habilidades e competências, projetos desenvolvidos e formações,
