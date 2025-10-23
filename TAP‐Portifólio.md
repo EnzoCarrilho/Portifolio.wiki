@@ -19,7 +19,6 @@ Deverá ser desenvolvido com HTML e CSS
 |            MARCOS            | PREVISÃO |  DATA |   
 | ---------------------------- | -------  | ----- |
 | Aprovação Inicial do Projeto |  Dia 1   | 16/10 |
-| Conclusão do Design          |  Dia 2   | 23/10 |
 | Início do Desenvolvimento    |  Dia 2   | 23/10 |
 | Revisão e Correções          |  Dia 3   | 23/10 |
 | Entrega Final                |  Dia 3   | 30/10 |
