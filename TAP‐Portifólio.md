@@ -26,7 +26,8 @@ Deverá ser desenvolvido com HTML e CSS
 |----------------------------- | -------- |
                 
 ## Equipe do Projeto
-Enzo Carrilho - Gerente e Desenvolvedor 
+Enzo Carrilho - Gerente e Desenvolvedor
+ 
 Yuri - Patrocinador(a)
 
 ## Premissas e Restrições
