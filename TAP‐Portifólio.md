@@ -32,7 +32,9 @@ Yuri - Patrocinador(a)
 
 ## Premissas e Restrições
 * Atrasar a entrega:
+
     Risco - Alto
+
     Solução - Chorar para a professora aumentar o prazo
 
 ## Fluxo de Caixa
