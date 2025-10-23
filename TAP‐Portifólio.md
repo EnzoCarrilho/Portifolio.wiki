@@ -38,7 +38,7 @@ Yuri - Patrocinador(a)
     Solução - Chorar para a professora aumentar o prazo
 
 ## Fluxo de Caixa
-* Desenvolvedor Front-End:
+* Desenvolvedor Jr:
 
     valor/hr = R$ 15,00 
 
