@@ -38,6 +38,8 @@ Yuri - Patrocinador(a)
     Solução - Chorar para a professora aumentar o prazo
 
 ## Fluxo de Caixa
-Desenvolvedor Front-End:
-valor/hr = R$ 15,00 
-custo = R$ 120,00 (4 horas/dia)
+* Desenvolvedor Front-End:
+
+    valor/hr = R$ 15,00 
+
+    custo = R$ 120,00 (4 horas/dia)
